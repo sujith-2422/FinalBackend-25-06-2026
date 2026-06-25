@@ -10,12 +10,21 @@ using OdometerService.Services;
 var builder = WebApplication.CreateBuilder(args);
 
 
-builder.Services.AddCors(options =>
+//builder.Services.AddCors(options =>
+//{
+//    options.AddPolicy("AllowAngular",
+//        policy => policy.WithOrigins("http://localhost:4200") // Your Angular URL
+//                        .AllowAnyMethod()                     // Allows GET, PUT, POST, DELETE
+//                        .AllowAnyHeader());                   // Allows Authorization 
+//});
+builder.Services.AddCors(Options =>
 {
-    options.AddPolicy("AllowAngular",
-        policy => policy.WithOrigins("http://localhost:4200") // Your Angular URL
-                        .AllowAnyMethod()                     // Allows GET, PUT, POST, DELETE
-                        .AllowAnyHeader());                   // Allows Authorization headers
+    Options.AddPolicy("policy", policy =>
+    {
+        policy.AllowAnyHeader();
+        policy.AllowAnyMethod();
+        policy.AllowAnyOrigin();
+    });
 });
 
 // 1. Add services to the container
@@ -85,7 +94,7 @@ builder.Services.AddSwaggerGen(c =>
 
 var app = builder.Build();
 
-app.UseCors("AllowAngular");
+app.UseCors("policy");
 
 // 4. Configure HTTP Request Pipeline
 if (app.Environment.IsDevelopment())

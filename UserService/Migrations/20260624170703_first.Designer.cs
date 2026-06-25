@@ -11,7 +11,7 @@ using UserService.Models;
 namespace UserService.Migrations
 {
     [DbContext(typeof(UserDbContext))]
-    [Migration("20260623062244_first")]
+    [Migration("20260624170703_first")]
     partial class first
     {
         /// <inheritdoc />

@@ -22,11 +22,21 @@ namespace ScheduleAssignmentService
                options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection"))
             );
 
-            builder.Services.AddCors(options => {
-                options.AddPolicy("AllowAngular", policy => {
-                    policy.WithOrigins("http://localhost:4200") // Must match your Angular URL exactly
-                          .AllowAnyMethod() // Allows GET, POST, PUT, DELETE
-                          .AllowAnyHeader(); // Allows Authorization headers
+            //builder.Services.AddCors(options => {
+            //    options.AddPolicy("AllowAngular", policy => {
+            //        policy.WithOrigins("http://localhost:4200") // Must match your Angular URL exactly
+            //              .AllowAnyMethod() // Allows GET, POST, PUT, DELETE
+            //              .AllowAnyHeader(); // Allows Authorization headers
+            //    });
+            //});
+
+            builder.Services.AddCors(Options =>
+            {
+                Options.AddPolicy("policy", policy =>
+                {
+                    policy.AllowAnyHeader();
+                    policy.AllowAnyMethod();
+                    policy.AllowAnyOrigin();
                 });
             });
 
@@ -98,7 +108,7 @@ namespace ScheduleAssignmentService
 
             var app = builder.Build();
 
-            app.UseCors("AllowAngular");
+            app.UseCors("policy");
 
             // Configure the HTTP request pipeline.
             if (app.Environment.IsDevelopment())

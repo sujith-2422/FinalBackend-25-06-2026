@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MasterService")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f92ca5d2fc1a5d39fbbbb7868b636653ed18abc6")]
 [assembly: System.Reflection.AssemblyProductAttribute("MasterService")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MasterService")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

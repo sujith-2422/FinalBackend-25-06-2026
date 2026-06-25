@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ScheduleAssignmentService")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f92ca5d2fc1a5d39fbbbb7868b636653ed18abc6")]
 [assembly: System.Reflection.AssemblyProductAttribute("ScheduleAssignmentService")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ScheduleAssignmentService")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -265,7 +265,7 @@ namespace VehicleService.Services
 
         public async Task<Vehicle?> AddVehicleAsync(Vehicle vehicle)
         {
-            if (vehicle == null || !IsValidVehicle(vehicle))
+            if (vehicle == null )
             {
                 return null;
             }

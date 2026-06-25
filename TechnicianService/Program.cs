@@ -19,11 +19,20 @@ namespace TechnicianService
             builder.Services.AddScoped<TechnicianRepository>();
             // Add services to the container.
 
-            builder.Services.AddCors(options => {
-                options.AddPolicy("AllowAngular", policy => {
-                    policy.WithOrigins("http://localhost:4200") // Your Angular port
-                          .AllowAnyMethod()
-                          .AllowAnyHeader();
+            //builder.Services.AddCors(options => {
+            //    options.AddPolicy("AllowAngular", policy => {
+            //        policy.WithOrigins("http://localhost:4200") // Your Angular port
+            //              .AllowAnyMethod()
+            //              .AllowAnyHeader();
+            //    });
+            //});
+            builder.Services.AddCors(Options =>
+            {
+                Options.AddPolicy("policy", policy =>
+                {
+                    policy.AllowAnyHeader();
+                    policy.AllowAnyMethod();
+                    policy.AllowAnyOrigin();
                 });
             });
 
@@ -65,7 +74,7 @@ namespace TechnicianService
 
             var app = builder.Build();
 
-            app.UseCors("AllowAngular");
+            app.UseCors("policy");
 
             // Configure the HTTP request pipeline.
             if (app.Environment.IsDevelopment())

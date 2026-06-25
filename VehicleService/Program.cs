@@ -81,12 +81,21 @@ namespace VehicleService
 
             builder.Services.AddControllers();
 
-            builder.Services.AddCors(options =>
+            //builder.Services.AddCors(options =>
+            //{
+            //    options.AddPolicy("AllowAngular",
+            //        policy => policy.WithOrigins("http://localhost:4200") // Your Angular URL
+            //                        .AllowAnyMethod()
+            //                        .AllowAnyHeader());
+            //});
+            builder.Services.AddCors(Options =>
             {
-                options.AddPolicy("AllowAngular",
-                    policy => policy.WithOrigins("http://localhost:4200") // Your Angular URL
-                                    .AllowAnyMethod()
-                                    .AllowAnyHeader());
+                Options.AddPolicy("policy", policy =>
+                {
+                    policy.AllowAnyHeader();
+                    policy.AllowAnyMethod();
+                    policy.AllowAnyOrigin();
+                });
             });
 
             // Configure Swagger to support JWT
@@ -123,7 +132,7 @@ namespace VehicleService
 
             var app = builder.Build();
 
-            app.UseCors("AllowAngular");
+            app.UseCors("policy");
 
             // Configure the HTTP request pipeline.
             if (app.Environment.IsDevelopment())

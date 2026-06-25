@@ -52,13 +52,23 @@ builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
 
-builder.Services.AddCors(options =>
+//builder.Services.AddCors(options =>
+//{
+//    options.AddPolicy("AllowAngular",
+//        policy => policy.WithOrigins("http://localhost:4200") // Your Angular URL
+//                        .AllowAnyMethod()
+//                        .AllowAnyHeader());
+//});
+builder.Services.AddCors(Options =>
 {
-    options.AddPolicy("AllowAngular",
-        policy => policy.WithOrigins("http://localhost:4200") // Your Angular URL
-                        .AllowAnyMethod()
-                        .AllowAnyHeader());
+    Options.AddPolicy("policy", policy =>
+    {
+        policy.AllowAnyHeader();
+        policy.AllowAnyMethod();
+        policy.AllowAnyOrigin();
+    });
 });
+
 
 // ... (after builder.Build())
 
@@ -67,7 +77,7 @@ builder.Services.AddCors(options =>
 
 var app = builder.Build();
 
-app.UseCors("AllowAngular");
+app.UseCors("policy");
 
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())

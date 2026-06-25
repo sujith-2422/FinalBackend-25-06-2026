@@ -12,7 +12,7 @@ using VehicleService.Models;
 namespace VehicleService.Migrations
 {
     [DbContext(typeof(VehicleDbContext))]
-    [Migration("20260623062205_first")]
+    [Migration("20260624170631_first")]
     partial class first
     {
         /// <inheritdoc />

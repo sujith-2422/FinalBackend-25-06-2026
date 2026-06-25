@@ -12,7 +12,7 @@ using ScheduleAssignmentService.Models;
 namespace ScheduleAssignmentService.Migrations
 {
     [DbContext(typeof(Schedule_Assignment_Context))]
-    [Migration("20260623062523_first")]
+    [Migration("20260624170817_first")]
     partial class first
     {
         /// <inheritdoc />

@@ -1,6 +1,8 @@
 {
   "ExpandedNodes": [
-    ""
+    "",
+    "\\OdometerService"
   ],
+  "SelectedNode": "\\OdometerService\\Program.cs",
   "PreviewInSolutionExplorer": false
 }

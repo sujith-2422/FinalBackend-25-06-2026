@@ -1,261 +1,265 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\",
+  "WorkspaceRootPath": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\scheduleservice\\controllers\\serviceschedulecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|solutionrelative:scheduleservice\\controllers\\serviceschedulecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\scheduleservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|solutionrelative:scheduleservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5BC7F759-3AF1-484C-F4E1-3A6013D09DB2}|ScheduleAssignmentService\\ScheduleAssignmentService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\scheduleassignmentservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5BC7F759-3AF1-484C-F4E1-3A6013D09DB2}|ScheduleAssignmentService\\ScheduleAssignmentService.csproj|solutionrelative:scheduleassignmentservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5BC7F759-3AF1-484C-F4E1-3A6013D09DB2}|ScheduleAssignmentService\\ScheduleAssignmentService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\scheduleassignmentservice\\repository\\schedule_assignment_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{5BC7F759-3AF1-484C-F4E1-3A6013D09DB2}|ScheduleAssignmentService\\ScheduleAssignmentService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\scheduleassignmentservice\\repository\\schedule_assignment_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5BC7F759-3AF1-484C-F4E1-3A6013D09DB2}|ScheduleAssignmentService\\ScheduleAssignmentService.csproj|solutionrelative:scheduleassignmentservice\\repository\\schedule_assignment_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5BC7F759-3AF1-484C-F4E1-3A6013D09DB2}|ScheduleAssignmentService\\ScheduleAssignmentService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\scheduleassignmentservice\\services\\scheduleassignmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{5BC7F759-3AF1-484C-F4E1-3A6013D09DB2}|ScheduleAssignmentService\\ScheduleAssignmentService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\scheduleassignmentservice\\services\\scheduleassignmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5BC7F759-3AF1-484C-F4E1-3A6013D09DB2}|ScheduleAssignmentService\\ScheduleAssignmentService.csproj|solutionrelative:scheduleassignmentservice\\services\\scheduleassignmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5BC7F759-3AF1-484C-F4E1-3A6013D09DB2}|ScheduleAssignmentService\\ScheduleAssignmentService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\scheduleassignmentservice\\controllers\\scheduleassignmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{5BC7F759-3AF1-484C-F4E1-3A6013D09DB2}|ScheduleAssignmentService\\ScheduleAssignmentService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\scheduleassignmentservice\\controllers\\scheduleassignmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5BC7F759-3AF1-484C-F4E1-3A6013D09DB2}|ScheduleAssignmentService\\ScheduleAssignmentService.csproj|solutionrelative:scheduleassignmentservice\\controllers\\scheduleassignmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5BC7F759-3AF1-484C-F4E1-3A6013D09DB2}|ScheduleAssignmentService\\ScheduleAssignmentService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\scheduleassignmentservice\\dto\\dtoclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5BC7F759-3AF1-484C-F4E1-3A6013D09DB2}|ScheduleAssignmentService\\ScheduleAssignmentService.csproj|solutionrelative:scheduleassignmentservice\\dto\\dtoclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\odometerservice\\services\\odometerservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|solutionrelative:odometerservice\\services\\odometerservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\odometerservice\\repository\\odometerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|solutionrelative:odometerservice\\repository\\odometerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\odometerservice\\controller\\odometercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|solutionrelative:odometerservice\\controller\\odometercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\odometerservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|solutionrelative:odometerservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\odometerservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|solutionrelative:odometerservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\odometerservice\\models\\odometer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|solutionrelative:odometerservice\\models\\odometer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\odometerservice\\dto\\odometerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|solutionrelative:odometerservice\\dto\\odometerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BC7A1826-4342-FDC7-57F9-67BF7C858063}|MasterService\\MasterService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\masterservice\\controllers\\mastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BC7A1826-4342-FDC7-57F9-67BF7C858063}|MasterService\\MasterService.csproj|solutionrelative:masterservice\\controllers\\mastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BC7A1826-4342-FDC7-57F9-67BF7C858063}|MasterService\\MasterService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\masterservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BC7A1826-4342-FDC7-57F9-67BF7C858063}|MasterService\\MasterService.csproj|solutionrelative:masterservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BC7A1826-4342-FDC7-57F9-67BF7C858063}|MasterService\\MasterService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\masterservice\\models\\master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BC7A1826-4342-FDC7-57F9-67BF7C858063}|MasterService\\MasterService.csproj|solutionrelative:masterservice\\models\\master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9BB3FC3C-472C-D1B0-F1ED-7BB671101E92}|ServiceHistoryService\\ServiceHistoryService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\servicehistoryservice\\repository\\servicehistoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9BB3FC3C-472C-D1B0-F1ED-7BB671101E92}|ServiceHistoryService\\ServiceHistoryService.csproj|solutionrelative:servicehistoryservice\\repository\\servicehistoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9BB3FC3C-472C-D1B0-F1ED-7BB671101E92}|ServiceHistoryService\\ServiceHistoryService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\servicehistoryservice\\service\\servicehistoryservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9BB3FC3C-472C-D1B0-F1ED-7BB671101E92}|ServiceHistoryService\\ServiceHistoryService.csproj|solutionrelative:servicehistoryservice\\service\\servicehistoryservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9BB3FC3C-472C-D1B0-F1ED-7BB671101E92}|ServiceHistoryService\\ServiceHistoryService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\servicehistoryservice\\controllers\\servicehistorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9BB3FC3C-472C-D1B0-F1ED-7BB671101E92}|ServiceHistoryService\\ServiceHistoryService.csproj|solutionrelative:servicehistoryservice\\controllers\\servicehistorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F8832160-6E8A-C1E0-17C8-08A5783EBD52}|UserService\\UserService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\userservice\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F8832160-6E8A-C1E0-17C8-08A5783EBD52}|UserService\\UserService.csproj|solutionrelative:userservice\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F8832160-6E8A-C1E0-17C8-08A5783EBD52}|UserService\\UserService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\userservice\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F8832160-6E8A-C1E0-17C8-08A5783EBD52}|UserService\\UserService.csproj|solutionrelative:userservice\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0ED585CA-4577-6312-6003-26EA7613552A}|TechnicianService\\TechnicianService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\technicianservice\\controllers\\technicianscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0ED585CA-4577-6312-6003-26EA7613552A}|TechnicianService\\TechnicianService.csproj|solutionrelative:technicianservice\\controllers\\technicianscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5BC7F759-3AF1-484C-F4E1-3A6013D09DB2}|ScheduleAssignmentService\\ScheduleAssignmentService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\scheduleassignmentservice\\models\\schedule_assignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5BC7F759-3AF1-484C-F4E1-3A6013D09DB2}|ScheduleAssignmentService\\ScheduleAssignmentService.csproj|solutionrelative:scheduleassignmentservice\\models\\schedule_assignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\vehicleservice\\controllers\\vehiclescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|solutionrelative:vehicleservice\\controllers\\vehiclescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F8832160-6E8A-C1E0-17C8-08A5783EBD52}|UserService\\UserService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\userservice\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F8832160-6E8A-C1E0-17C8-08A5783EBD52}|UserService\\UserService.csproj|solutionrelative:userservice\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BC7A1826-4342-FDC7-57F9-67BF7C858063}|MasterService\\MasterService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\masterservice\\migrations\\20260623063114_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BC7A1826-4342-FDC7-57F9-67BF7C858063}|MasterService\\MasterService.csproj|solutionrelative:masterservice\\migrations\\20260623063114_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\odometerservice\\migrations\\20260623063045_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|solutionrelative:odometerservice\\migrations\\20260623063045_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5BC7F759-3AF1-484C-F4E1-3A6013D09DB2}|ScheduleAssignmentService\\ScheduleAssignmentService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\scheduleassignmentservice\\migrations\\20260623062523_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5BC7F759-3AF1-484C-F4E1-3A6013D09DB2}|ScheduleAssignmentService\\ScheduleAssignmentService.csproj|solutionrelative:scheduleassignmentservice\\migrations\\20260623062523_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\scheduleservice\\migrations\\20260623062427_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|solutionrelative:scheduleservice\\migrations\\20260623062427_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9BB3FC3C-472C-D1B0-F1ED-7BB671101E92}|ServiceHistoryService\\ServiceHistoryService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\servicehistoryservice\\migrations\\20260623062404_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9BB3FC3C-472C-D1B0-F1ED-7BB671101E92}|ServiceHistoryService\\ServiceHistoryService.csproj|solutionrelative:servicehistoryservice\\migrations\\20260623062404_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0ED585CA-4577-6312-6003-26EA7613552A}|TechnicianService\\TechnicianService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\technicianservice\\migrations\\20260623062334_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0ED585CA-4577-6312-6003-26EA7613552A}|TechnicianService\\TechnicianService.csproj|solutionrelative:technicianservice\\migrations\\20260623062334_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F8832160-6E8A-C1E0-17C8-08A5783EBD52}|UserService\\UserService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\userservice\\migrations\\20260623062244_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F8832160-6E8A-C1E0-17C8-08A5783EBD52}|UserService\\UserService.csproj|solutionrelative:userservice\\migrations\\20260623062244_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\vehicleservice\\migrations\\20260623062205_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|solutionrelative:vehicleservice\\migrations\\20260623062205_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0ED585CA-4577-6312-6003-26EA7613552A}|TechnicianService\\TechnicianService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\technicianservice\\repository\\technicianrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0ED585CA-4577-6312-6003-26EA7613552A}|TechnicianService\\TechnicianService.csproj|solutionrelative:technicianservice\\repository\\technicianrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\scheduleservice\\models\\serviceschedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|solutionrelative:scheduleservice\\models\\serviceschedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\scheduleservice\\services\\servicescheduleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|solutionrelative:scheduleservice\\services\\servicescheduleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\scheduleservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|solutionrelative:scheduleservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5BC7F759-3AF1-484C-F4E1-3A6013D09DB2}|ScheduleAssignmentService\\ScheduleAssignmentService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\scheduleassignmentservice\\scheduleassignmentservice.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
-      "RelativeMoniker": "D:0:0:{5BC7F759-3AF1-484C-F4E1-3A6013D09DB2}|ScheduleAssignmentService\\ScheduleAssignmentService.csproj|solutionrelative:scheduleassignmentservice\\scheduleassignmentservice.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9BB3FC3C-472C-D1B0-F1ED-7BB671101E92}|ServiceHistoryService\\ServiceHistoryService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\servicehistoryservice\\models\\servicehistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9BB3FC3C-472C-D1B0-F1ED-7BB671101E92}|ServiceHistoryService\\ServiceHistoryService.csproj|solutionrelative:servicehistoryservice\\models\\servicehistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9BB3FC3C-472C-D1B0-F1ED-7BB671101E92}|ServiceHistoryService\\ServiceHistoryService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\servicehistoryservice\\dtos\\servicehistorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9BB3FC3C-472C-D1B0-F1ED-7BB671101E92}|ServiceHistoryService\\ServiceHistoryService.csproj|solutionrelative:servicehistoryservice\\dtos\\servicehistorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\scheduleservice\\backgroundservice\\schedulemonitoringworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|solutionrelative:scheduleservice\\backgroundservice\\schedulemonitoringworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9BB3FC3C-472C-D1B0-F1ED-7BB671101E92}|ServiceHistoryService\\ServiceHistoryService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\servicehistoryservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9BB3FC3C-472C-D1B0-F1ED-7BB671101E92}|ServiceHistoryService\\ServiceHistoryService.csproj|solutionrelative:servicehistoryservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0ED585CA-4577-6312-6003-26EA7613552A}|TechnicianService\\TechnicianService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\technicianservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0ED585CA-4577-6312-6003-26EA7613552A}|TechnicianService\\TechnicianService.csproj|solutionrelative:technicianservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\scheduleservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|solutionrelative:scheduleservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0ED585CA-4577-6312-6003-26EA7613552A}|TechnicianService\\TechnicianService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\technicianservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{0ED585CA-4577-6312-6003-26EA7613552A}|TechnicianService\\TechnicianService.csproj|solutionrelative:technicianservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BC7A1826-4342-FDC7-57F9-67BF7C858063}|MasterService\\MasterService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\masterservice\\repository\\masterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BC7A1826-4342-FDC7-57F9-67BF7C858063}|MasterService\\MasterService.csproj|solutionrelative:masterservice\\repository\\masterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\scheduleservice\\dtos\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|solutionrelative:scheduleservice\\dtos\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\scheduleservice\\dtos\\masterdataresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|solutionrelative:scheduleservice\\dtos\\masterdataresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\scheduleservice\\models\\serviceschedulecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|solutionrelative:scheduleservice\\models\\serviceschedulecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\scheduleservice\\dtos\\masterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|solutionrelative:scheduleservice\\dtos\\masterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\vehicleservice\\models\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|solutionrelative:vehicleservice\\models\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\vehicleservice\\services\\vehiclesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|solutionrelative:vehicleservice\\services\\vehiclesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\vehicleservice\\repository\\vehiclerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\vehicleservice\\repository\\vehiclerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|solutionrelative:vehicleservice\\repository\\vehiclerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\vehicleservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|solutionrelative:vehicleservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\vehicleservice\\models\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|solutionrelative:vehicleservice\\models\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\vehicleservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|solutionrelative:vehicleservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\vehicleservice\\controllers\\vehiclescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|solutionrelative:vehicleservice\\controllers\\vehiclescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\vehicleservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|solutionrelative:vehicleservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\vehicleservice\\services\\vehiclesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|solutionrelative:vehicleservice\\services\\vehiclesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\vehicleservice\\dtos\\masterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|solutionrelative:vehicleservice\\dtos\\masterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F8832160-6E8A-C1E0-17C8-08A5783EBD52}|UserService\\UserService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\userservice\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8832160-6E8A-C1E0-17C8-08A5783EBD52}|UserService\\UserService.csproj|solutionrelative:userservice\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F8832160-6E8A-C1E0-17C8-08A5783EBD52}|UserService\\UserService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\userservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F8832160-6E8A-C1E0-17C8-08A5783EBD52}|UserService\\UserService.csproj|solutionrelative:userservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F8832160-6E8A-C1E0-17C8-08A5783EBD52}|UserService\\UserService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\userservice\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8832160-6E8A-C1E0-17C8-08A5783EBD52}|UserService\\UserService.csproj|solutionrelative:userservice\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0ED585CA-4577-6312-6003-26EA7613552A}|TechnicianService\\TechnicianService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\technicianservice\\models\\technician.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0ED585CA-4577-6312-6003-26EA7613552A}|TechnicianService\\TechnicianService.csproj|solutionrelative:technicianservice\\models\\technician.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F8832160-6E8A-C1E0-17C8-08A5783EBD52}|UserService\\UserService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\userservice\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{F8832160-6E8A-C1E0-17C8-08A5783EBD52}|UserService\\UserService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\userservice\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F8832160-6E8A-C1E0-17C8-08A5783EBD52}|UserService\\UserService.csproj|solutionrelative:userservice\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F8832160-6E8A-C1E0-17C8-08A5783EBD52}|UserService\\UserService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\userservice\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{F8832160-6E8A-C1E0-17C8-08A5783EBD52}|UserService\\UserService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\userservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F8832160-6E8A-C1E0-17C8-08A5783EBD52}|UserService\\UserService.csproj|solutionrelative:userservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\odometerservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|solutionrelative:odometerservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC7A1826-4342-FDC7-57F9-67BF7C858063}|MasterService\\MasterService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\masterservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC7A1826-4342-FDC7-57F9-67BF7C858063}|MasterService\\MasterService.csproj|solutionrelative:masterservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC7F759-3AF1-484C-F4E1-3A6013D09DB2}|ScheduleAssignmentService\\ScheduleAssignmentService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\scheduleassignmentservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC7F759-3AF1-484C-F4E1-3A6013D09DB2}|ScheduleAssignmentService\\ScheduleAssignmentService.csproj|solutionrelative:scheduleassignmentservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\scheduleservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|solutionrelative:scheduleservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BB3FC3C-472C-D1B0-F1ED-7BB671101E92}|ServiceHistoryService\\ServiceHistoryService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\servicehistoryservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BB3FC3C-472C-D1B0-F1ED-7BB671101E92}|ServiceHistoryService\\ServiceHistoryService.csproj|solutionrelative:servicehistoryservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED585CA-4577-6312-6003-26EA7613552A}|TechnicianService\\TechnicianService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\technicianservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ED585CA-4577-6312-6003-26EA7613552A}|TechnicianService\\TechnicianService.csproj|solutionrelative:technicianservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\vehicleservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|solutionrelative:vehicleservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8832160-6E8A-C1E0-17C8-08A5783EBD52}|UserService\\UserService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\userservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8832160-6E8A-C1E0-17C8-08A5783EBD52}|UserService\\UserService.csproj|solutionrelative:userservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC7A1826-4342-FDC7-57F9-67BF7C858063}|MasterService\\MasterService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\masterservice\\migrations\\20260624170851_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC7A1826-4342-FDC7-57F9-67BF7C858063}|MasterService\\MasterService.csproj|solutionrelative:masterservice\\migrations\\20260624170851_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\odometerservice\\migrations\\20260624170833_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|solutionrelative:odometerservice\\migrations\\20260624170833_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC7F759-3AF1-484C-F4E1-3A6013D09DB2}|ScheduleAssignmentService\\ScheduleAssignmentService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\scheduleassignmentservice\\migrations\\20260624170817_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC7F759-3AF1-484C-F4E1-3A6013D09DB2}|ScheduleAssignmentService\\ScheduleAssignmentService.csproj|solutionrelative:scheduleassignmentservice\\migrations\\20260624170817_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\scheduleservice\\migrations\\20260624170759_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|solutionrelative:scheduleservice\\migrations\\20260624170759_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BB3FC3C-472C-D1B0-F1ED-7BB671101E92}|ServiceHistoryService\\ServiceHistoryService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\servicehistoryservice\\migrations\\20260624170739_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BB3FC3C-472C-D1B0-F1ED-7BB671101E92}|ServiceHistoryService\\ServiceHistoryService.csproj|solutionrelative:servicehistoryservice\\migrations\\20260624170739_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED585CA-4577-6312-6003-26EA7613552A}|TechnicianService\\TechnicianService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\technicianservice\\migrations\\20260624170720_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ED585CA-4577-6312-6003-26EA7613552A}|TechnicianService\\TechnicianService.csproj|solutionrelative:technicianservice\\migrations\\20260624170720_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8832160-6E8A-C1E0-17C8-08A5783EBD52}|UserService\\UserService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\userservice\\migrations\\20260624170703_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8832160-6E8A-C1E0-17C8-08A5783EBD52}|UserService\\UserService.csproj|solutionrelative:userservice\\migrations\\20260624170703_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\vehicleservice\\migrations\\20260624170631_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|solutionrelative:vehicleservice\\migrations\\20260624170631_first.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\scheduleservice\\controllers\\serviceschedulecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|solutionrelative:scheduleservice\\controllers\\serviceschedulecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC7F759-3AF1-484C-F4E1-3A6013D09DB2}|ScheduleAssignmentService\\ScheduleAssignmentService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\scheduleassignmentservice\\models\\schedule_assignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC7F759-3AF1-484C-F4E1-3A6013D09DB2}|ScheduleAssignmentService\\ScheduleAssignmentService.csproj|solutionrelative:scheduleassignmentservice\\models\\schedule_assignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC7F759-3AF1-484C-F4E1-3A6013D09DB2}|ScheduleAssignmentService\\ScheduleAssignmentService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\scheduleassignmentservice\\dto\\dtoclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BC7F759-3AF1-484C-F4E1-3A6013D09DB2}|ScheduleAssignmentService\\ScheduleAssignmentService.csproj|solutionrelative:scheduleassignmentservice\\dto\\dtoclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\odometerservice\\services\\odometerservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|solutionrelative:odometerservice\\services\\odometerservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\odometerservice\\repository\\odometerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|solutionrelative:odometerservice\\repository\\odometerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\odometerservice\\controller\\odometercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|solutionrelative:odometerservice\\controller\\odometercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\odometerservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|solutionrelative:odometerservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\odometerservice\\models\\odometer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|solutionrelative:odometerservice\\models\\odometer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\odometerservice\\dto\\odometerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2F039F3-102C-D981-0273-D3F34E76A4A1}|OdometerService\\OdometerService.csproj|solutionrelative:odometerservice\\dto\\odometerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC7A1826-4342-FDC7-57F9-67BF7C858063}|MasterService\\MasterService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\masterservice\\controllers\\mastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC7A1826-4342-FDC7-57F9-67BF7C858063}|MasterService\\MasterService.csproj|solutionrelative:masterservice\\controllers\\mastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC7A1826-4342-FDC7-57F9-67BF7C858063}|MasterService\\MasterService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\masterservice\\models\\master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC7A1826-4342-FDC7-57F9-67BF7C858063}|MasterService\\MasterService.csproj|solutionrelative:masterservice\\models\\master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BB3FC3C-472C-D1B0-F1ED-7BB671101E92}|ServiceHistoryService\\ServiceHistoryService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\servicehistoryservice\\repository\\servicehistoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BB3FC3C-472C-D1B0-F1ED-7BB671101E92}|ServiceHistoryService\\ServiceHistoryService.csproj|solutionrelative:servicehistoryservice\\repository\\servicehistoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BB3FC3C-472C-D1B0-F1ED-7BB671101E92}|ServiceHistoryService\\ServiceHistoryService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\servicehistoryservice\\service\\servicehistoryservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BB3FC3C-472C-D1B0-F1ED-7BB671101E92}|ServiceHistoryService\\ServiceHistoryService.csproj|solutionrelative:servicehistoryservice\\service\\servicehistoryservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BB3FC3C-472C-D1B0-F1ED-7BB671101E92}|ServiceHistoryService\\ServiceHistoryService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\servicehistoryservice\\controllers\\servicehistorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BB3FC3C-472C-D1B0-F1ED-7BB671101E92}|ServiceHistoryService\\ServiceHistoryService.csproj|solutionrelative:servicehistoryservice\\controllers\\servicehistorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED585CA-4577-6312-6003-26EA7613552A}|TechnicianService\\TechnicianService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\technicianservice\\controllers\\technicianscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ED585CA-4577-6312-6003-26EA7613552A}|TechnicianService\\TechnicianService.csproj|solutionrelative:technicianservice\\controllers\\technicianscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8832160-6E8A-C1E0-17C8-08A5783EBD52}|UserService\\UserService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\userservice\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8832160-6E8A-C1E0-17C8-08A5783EBD52}|UserService\\UserService.csproj|solutionrelative:userservice\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED585CA-4577-6312-6003-26EA7613552A}|TechnicianService\\TechnicianService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\technicianservice\\repository\\technicianrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ED585CA-4577-6312-6003-26EA7613552A}|TechnicianService\\TechnicianService.csproj|solutionrelative:technicianservice\\repository\\technicianrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\scheduleservice\\models\\serviceschedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|solutionrelative:scheduleservice\\models\\serviceschedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\scheduleservice\\services\\servicescheduleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|solutionrelative:scheduleservice\\services\\servicescheduleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\scheduleservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|solutionrelative:scheduleservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC7F759-3AF1-484C-F4E1-3A6013D09DB2}|ScheduleAssignmentService\\ScheduleAssignmentService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\scheduleassignmentservice\\scheduleassignmentservice.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{5BC7F759-3AF1-484C-F4E1-3A6013D09DB2}|ScheduleAssignmentService\\ScheduleAssignmentService.csproj|solutionrelative:scheduleassignmentservice\\scheduleassignmentservice.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BB3FC3C-472C-D1B0-F1ED-7BB671101E92}|ServiceHistoryService\\ServiceHistoryService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\servicehistoryservice\\models\\servicehistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BB3FC3C-472C-D1B0-F1ED-7BB671101E92}|ServiceHistoryService\\ServiceHistoryService.csproj|solutionrelative:servicehistoryservice\\models\\servicehistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BB3FC3C-472C-D1B0-F1ED-7BB671101E92}|ServiceHistoryService\\ServiceHistoryService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\servicehistoryservice\\dtos\\servicehistorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BB3FC3C-472C-D1B0-F1ED-7BB671101E92}|ServiceHistoryService\\ServiceHistoryService.csproj|solutionrelative:servicehistoryservice\\dtos\\servicehistorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\scheduleservice\\backgroundservice\\schedulemonitoringworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|solutionrelative:scheduleservice\\backgroundservice\\schedulemonitoringworker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\scheduleservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|solutionrelative:scheduleservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED585CA-4577-6312-6003-26EA7613552A}|TechnicianService\\TechnicianService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\technicianservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0ED585CA-4577-6312-6003-26EA7613552A}|TechnicianService\\TechnicianService.csproj|solutionrelative:technicianservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC7A1826-4342-FDC7-57F9-67BF7C858063}|MasterService\\MasterService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\masterservice\\repository\\masterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC7A1826-4342-FDC7-57F9-67BF7C858063}|MasterService\\MasterService.csproj|solutionrelative:masterservice\\repository\\masterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\scheduleservice\\dtos\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|solutionrelative:scheduleservice\\dtos\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\scheduleservice\\dtos\\masterdataresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|solutionrelative:scheduleservice\\dtos\\masterdataresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\scheduleservice\\models\\serviceschedulecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|solutionrelative:scheduleservice\\models\\serviceschedulecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\scheduleservice\\dtos\\masterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|solutionrelative:scheduleservice\\dtos\\masterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\vehicleservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|solutionrelative:vehicleservice\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\vehicleservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|solutionrelative:vehicleservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\vehicleservice\\dtos\\masterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26E47A94-3C1F-61E0-D206-E4B7501BF371}|VehicleService\\VehicleService.csproj|solutionrelative:vehicleservice\\dtos\\masterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0ED585CA-4577-6312-6003-26EA7613552A}|TechnicianService\\TechnicianService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\technicianservice\\models\\technician.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0ED585CA-4577-6312-6003-26EA7613552A}|TechnicianService\\TechnicianService.csproj|solutionrelative:technicianservice\\models\\technician.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8832160-6E8A-C1E0-17C8-08A5783EBD52}|UserService\\UserService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\userservice\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F8832160-6E8A-C1E0-17C8-08A5783EBD52}|UserService\\UserService.csproj|solutionrelative:userservice\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F8832160-6E8A-C1E0-17C8-08A5783EBD52}|UserService\\UserService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\userservice\\repository\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{F8832160-6E8A-C1E0-17C8-08A5783EBD52}|UserService\\UserService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\userservice\\repository\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F8832160-6E8A-C1E0-17C8-08A5783EBD52}|UserService\\UserService.csproj|solutionrelative:userservice\\repository\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|c:\\users\\2492254\\downloads\\mastersolution (7)\\fleetbackend\\scheduleservice\\scheduleservice.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "AbsoluteMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|c:\\users\\2492233\\onedrive - cognizant\\desktop\\project\\backend\\backendfinalafterallchanges\\scheduleservice\\scheduleservice.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
       "RelativeMoniker": "D:0:0:{6C09AD84-2614-64A2-DA26-444287661D6A}|ScheduleService\\ScheduleService.csproj|solutionrelative:scheduleservice\\scheduleservice.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
     }
   ],
@@ -266,179 +270,388 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 27,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 4,
               "Title": "Vehicle.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\VehicleService\\Models\\Vehicle.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\VehicleService\\Models\\Vehicle.cs",
               "RelativeDocumentMoniker": "VehicleService\\Models\\Vehicle.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\VehicleService\\Models\\Vehicle.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\VehicleService\\Models\\Vehicle.cs",
               "RelativeToolTip": "VehicleService\\Models\\Vehicle.cs",
-              "ViewState": "AgIAACAAAAAAAAAAAAASwC0AAAAqAAAAAAAAAA==",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAMwC0AAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-16T03:28:53.095Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ScheduleAssignmentController.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleAssignmentService\\Controllers\\ScheduleAssignmentController.cs",
+              "RelativeDocumentMoniker": "ScheduleAssignmentService\\Controllers\\ScheduleAssignmentController.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleAssignmentService\\Controllers\\ScheduleAssignmentController.cs",
+              "RelativeToolTip": "ScheduleAssignmentService\\Controllers\\ScheduleAssignmentController.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAnwJEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T17:11:42.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ScheduleAssignmentService.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleAssignmentService\\Services\\ScheduleAssignmentService.cs",
+              "RelativeDocumentMoniker": "ScheduleAssignmentService\\Services\\ScheduleAssignmentService.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleAssignmentService\\Services\\ScheduleAssignmentService.cs",
+              "RelativeToolTip": "ScheduleAssignmentService\\Services\\ScheduleAssignmentService.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAnwD4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T17:15:16.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Schedule_Assignment_Repository.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleAssignmentService\\Repository\\Schedule_Assignment_Repository.cs",
+              "RelativeDocumentMoniker": "ScheduleAssignmentService\\Repository\\Schedule_Assignment_Repository.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleAssignmentService\\Repository\\Schedule_Assignment_Repository.cs",
+              "RelativeToolTip": "ScheduleAssignmentService\\Repository\\Schedule_Assignment_Repository.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAnwLoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T09:25:09.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VehicleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\VehicleService\\Repository\\VehicleRepository.cs",
+              "RelativeDocumentMoniker": "VehicleService\\Repository\\VehicleRepository.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\VehicleService\\Repository\\VehicleRepository.cs",
+              "RelativeToolTip": "VehicleService\\Repository\\VehicleRepository.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAnwBQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T09:41:04.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "VehiclesController.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\VehicleService\\Controllers\\VehiclesController.cs",
+              "RelativeDocumentMoniker": "VehicleService\\Controllers\\VehiclesController.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\VehicleService\\Controllers\\VehiclesController.cs",
+              "RelativeToolTip": "VehicleService\\Controllers\\VehiclesController.cs",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAnwKwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T10:17:41.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VehiclesService.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\VehicleService\\Services\\VehiclesService.cs",
+              "RelativeDocumentMoniker": "VehicleService\\Services\\VehiclesService.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\VehicleService\\Services\\VehiclesService.cs",
+              "RelativeToolTip": "VehicleService\\Services\\VehiclesService.cs",
+              "ViewState": "AgIAAAwBAAAAAAAAAAAnwB0BAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T03:30:01.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\UserService\\Models\\User.cs",
+              "RelativeDocumentMoniker": "UserService\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\UserService\\Models\\User.cs",
+              "RelativeToolTip": "UserService\\Models\\User.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAIwAkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T09:25:09.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserDTO.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\UserService\\DTO\\UserDTO.cs",
+              "RelativeDocumentMoniker": "UserService\\DTO\\UserDTO.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\UserService\\DTO\\UserDTO.cs",
+              "RelativeToolTip": "UserService\\DTO\\UserDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T09:36:06.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\UserService\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "UserService\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\UserService\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "UserService\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwC4AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T11:40:30.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\UserService\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "UserService\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\UserService\\Properties\\launchSettings.json",
+              "RelativeToolTip": "UserService\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-25T03:31:07.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\OdometerService\\Program.cs",
+              "RelativeDocumentMoniker": "OdometerService\\Program.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\OdometerService\\Program.cs",
+              "RelativeToolTip": "OdometerService\\Program.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAGMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T05:03:36.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\TechnicianService\\Program.cs",
+              "RelativeDocumentMoniker": "TechnicianService\\Program.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\TechnicianService\\Program.cs",
+              "RelativeToolTip": "TechnicianService\\Program.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAQwFAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T16:30:18.655Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 12,
-              "Title": "Odometer.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\OdometerService\\Models\\Odometer.cs",
-              "RelativeDocumentMoniker": "OdometerService\\Models\\Odometer.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\OdometerService\\Models\\Odometer.cs",
-              "RelativeToolTip": "OdometerService\\Models\\Odometer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\MasterService\\Program.cs",
+              "RelativeDocumentMoniker": "MasterService\\Program.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\MasterService\\Program.cs",
+              "RelativeToolTip": "MasterService\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-24T00:46:54.564Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-24T00:45:35.011Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 13,
-              "Title": "OdometerDTO.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\OdometerService\\DTO\\OdometerDTO.cs",
-              "RelativeDocumentMoniker": "OdometerService\\DTO\\OdometerDTO.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\OdometerService\\DTO\\OdometerDTO.cs",
-              "RelativeToolTip": "OdometerService\\DTO\\OdometerDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleAssignmentService\\Program.cs",
+              "RelativeDocumentMoniker": "ScheduleAssignmentService\\Program.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleAssignmentService\\Program.cs",
+              "RelativeToolTip": "ScheduleAssignmentService\\Program.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAQwG4AAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-24T00:46:48.082Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-17T17:25:43.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleService\\Program.cs",
+              "RelativeDocumentMoniker": "ScheduleService\\Program.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleService\\Program.cs",
+              "RelativeToolTip": "ScheduleService\\Program.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAQwGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T09:44:16.36Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 15,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\MasterService\\Program.cs",
-              "RelativeDocumentMoniker": "MasterService\\Program.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\MasterService\\Program.cs",
-              "RelativeToolTip": "MasterService\\Program.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ServiceHistoryService\\Program.cs",
+              "RelativeDocumentMoniker": "ServiceHistoryService\\Program.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ServiceHistoryService\\Program.cs",
+              "RelativeToolTip": "ServiceHistoryService\\Program.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAQwFcAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-24T00:45:35.011Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+              "WhenOpened": "2026-06-16T14:39:57.801Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "20260623063114_first.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\MasterService\\Migrations\\20260623063114_first.cs",
-              "RelativeDocumentMoniker": "MasterService\\Migrations\\20260623063114_first.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\MasterService\\Migrations\\20260623063114_first.cs",
-              "RelativeToolTip": "MasterService\\Migrations\\20260623063114_first.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\VehicleService\\Program.cs",
+              "RelativeDocumentMoniker": "VehicleService\\Program.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\VehicleService\\Program.cs",
+              "RelativeToolTip": "VehicleService\\Program.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAQwIYAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-23T06:31:15.23Z"
+              "WhenOpened": "2026-06-16T04:56:13.003Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "20260623063045_first.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\OdometerService\\Migrations\\20260623063045_first.cs",
-              "RelativeDocumentMoniker": "OdometerService\\Migrations\\20260623063045_first.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\OdometerService\\Migrations\\20260623063045_first.cs",
-              "RelativeToolTip": "OdometerService\\Migrations\\20260623063045_first.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\UserService\\Program.cs",
+              "RelativeDocumentMoniker": "UserService\\Program.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\UserService\\Program.cs",
+              "RelativeToolTip": "UserService\\Program.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAE8AAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-23T06:30:45.935Z"
+              "WhenOpened": "2026-06-15T09:41:42.037Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "20260623062523_first.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleAssignmentService\\Migrations\\20260623062523_first.cs",
-              "RelativeDocumentMoniker": "ScheduleAssignmentService\\Migrations\\20260623062523_first.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleAssignmentService\\Migrations\\20260623062523_first.cs",
-              "RelativeToolTip": "ScheduleAssignmentService\\Migrations\\20260623062523_first.cs",
+              "DocumentIndex": 21,
+              "Title": "20260624170817_first.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleAssignmentService\\Migrations\\20260624170817_first.cs",
+              "RelativeDocumentMoniker": "ScheduleAssignmentService\\Migrations\\20260624170817_first.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleAssignmentService\\Migrations\\20260624170817_first.cs",
+              "RelativeToolTip": "ScheduleAssignmentService\\Migrations\\20260624170817_first.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-23T06:25:24.721Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "20260623062427_first.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleService\\Migrations\\20260623062427_first.cs",
-              "RelativeDocumentMoniker": "ScheduleService\\Migrations\\20260623062427_first.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleService\\Migrations\\20260623062427_first.cs",
-              "RelativeToolTip": "ScheduleService\\Migrations\\20260623062427_first.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-23T06:24:28.291Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "20260623062404_first.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ServiceHistoryService\\Migrations\\20260623062404_first.cs",
-              "RelativeDocumentMoniker": "ServiceHistoryService\\Migrations\\20260623062404_first.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ServiceHistoryService\\Migrations\\20260623062404_first.cs",
-              "RelativeToolTip": "ServiceHistoryService\\Migrations\\20260623062404_first.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-23T06:24:04.829Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "20260623062334_first.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\TechnicianService\\Migrations\\20260623062334_first.cs",
-              "RelativeDocumentMoniker": "TechnicianService\\Migrations\\20260623062334_first.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\TechnicianService\\Migrations\\20260623062334_first.cs",
-              "RelativeToolTip": "TechnicianService\\Migrations\\20260623062334_first.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-23T06:23:34.828Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "20260623062244_first.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\UserService\\Migrations\\20260623062244_first.cs",
-              "RelativeDocumentMoniker": "UserService\\Migrations\\20260623062244_first.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\UserService\\Migrations\\20260623062244_first.cs",
-              "RelativeToolTip": "UserService\\Migrations\\20260623062244_first.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-23T06:22:44.943Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 33,
-              "Title": "20260623062205_first.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\VehicleService\\Migrations\\20260623062205_first.cs",
-              "RelativeDocumentMoniker": "VehicleService\\Migrations\\20260623062205_first.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\VehicleService\\Migrations\\20260623062205_first.cs",
-              "RelativeToolTip": "VehicleService\\Migrations\\20260623062205_first.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-23T06:22:06.167Z"
+              "WhenOpened": "2026-06-24T17:08:17.834Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 19,
+              "Title": "20260624170851_first.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\MasterService\\Migrations\\20260624170851_first.cs",
+              "RelativeDocumentMoniker": "MasterService\\Migrations\\20260624170851_first.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\MasterService\\Migrations\\20260624170851_first.cs",
+              "RelativeToolTip": "MasterService\\Migrations\\20260624170851_first.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T17:08:52.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20260624170833_first.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\OdometerService\\Migrations\\20260624170833_first.cs",
+              "RelativeDocumentMoniker": "OdometerService\\Migrations\\20260624170833_first.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\OdometerService\\Migrations\\20260624170833_first.cs",
+              "RelativeToolTip": "OdometerService\\Migrations\\20260624170833_first.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T17:08:34.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20260624170759_first.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleService\\Migrations\\20260624170759_first.cs",
+              "RelativeDocumentMoniker": "ScheduleService\\Migrations\\20260624170759_first.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleService\\Migrations\\20260624170759_first.cs",
+              "RelativeToolTip": "ScheduleService\\Migrations\\20260624170759_first.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T17:08:00.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20260624170739_first.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ServiceHistoryService\\Migrations\\20260624170739_first.cs",
+              "RelativeDocumentMoniker": "ServiceHistoryService\\Migrations\\20260624170739_first.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ServiceHistoryService\\Migrations\\20260624170739_first.cs",
+              "RelativeToolTip": "ServiceHistoryService\\Migrations\\20260624170739_first.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T17:07:40.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20260624170720_first.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\TechnicianService\\Migrations\\20260624170720_first.cs",
+              "RelativeDocumentMoniker": "TechnicianService\\Migrations\\20260624170720_first.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\TechnicianService\\Migrations\\20260624170720_first.cs",
+              "RelativeToolTip": "TechnicianService\\Migrations\\20260624170720_first.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T17:07:21.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20260624170703_first.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\UserService\\Migrations\\20260624170703_first.cs",
+              "RelativeDocumentMoniker": "UserService\\Migrations\\20260624170703_first.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\UserService\\Migrations\\20260624170703_first.cs",
+              "RelativeToolTip": "UserService\\Migrations\\20260624170703_first.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T17:07:04.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "20260624170631_first.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\VehicleService\\Migrations\\20260624170631_first.cs",
+              "RelativeDocumentMoniker": "VehicleService\\Migrations\\20260624170631_first.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\VehicleService\\Migrations\\20260624170631_first.cs",
+              "RelativeToolTip": "VehicleService\\Migrations\\20260624170631_first.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T17:06:32.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "OdometerDTO.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\OdometerService\\DTO\\OdometerDTO.cs",
+              "RelativeDocumentMoniker": "OdometerService\\DTO\\OdometerDTO.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\OdometerService\\DTO\\OdometerDTO.cs",
+              "RelativeToolTip": "OdometerService\\DTO\\OdometerDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T00:46:48.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ServiceScheduleController.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleService\\Controllers\\ServiceScheduleController.cs",
+              "RelativeDocumentMoniker": "ScheduleService\\Controllers\\ServiceScheduleController.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleService\\Controllers\\ServiceScheduleController.cs",
+              "RelativeToolTip": "ScheduleService\\Controllers\\ServiceScheduleController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAcwBkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T06:57:18.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Odometer.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\OdometerService\\Models\\Odometer.cs",
+              "RelativeDocumentMoniker": "OdometerService\\Models\\Odometer.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\OdometerService\\Models\\Odometer.cs",
+              "RelativeToolTip": "OdometerService\\Models\\Odometer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T00:46:54.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
               "Title": "ServiceHistoryController.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ServiceHistoryService\\Controllers\\ServiceHistoryController.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ServiceHistoryService\\Controllers\\ServiceHistoryController.cs",
               "RelativeDocumentMoniker": "ServiceHistoryService\\Controllers\\ServiceHistoryController.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ServiceHistoryService\\Controllers\\ServiceHistoryController.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ServiceHistoryService\\Controllers\\ServiceHistoryController.cs",
               "RelativeToolTip": "ServiceHistoryService\\Controllers\\ServiceHistoryController.cs",
               "ViewState": "AgIAAHAAAAAAAAAAAAAswI0AAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -446,24 +659,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ScheduleAssignmentController.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleAssignmentService\\Controllers\\ScheduleAssignmentController.cs",
-              "RelativeDocumentMoniker": "ScheduleAssignmentService\\Controllers\\ScheduleAssignmentController.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleAssignmentService\\Controllers\\ScheduleAssignmentController.cs*",
-              "RelativeToolTip": "ScheduleAssignmentService\\Controllers\\ScheduleAssignmentController.cs*",
-              "ViewState": "AgIAADoAAAAAAAAAAAAvwFAAAAATAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-17T17:11:42.581Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 41,
               "Title": "TechniciansController.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\TechnicianService\\Controllers\\TechniciansController.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\TechnicianService\\Controllers\\TechniciansController.cs",
               "RelativeDocumentMoniker": "TechnicianService\\Controllers\\TechniciansController.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\TechnicianService\\Controllers\\TechniciansController.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\TechnicianService\\Controllers\\TechniciansController.cs",
               "RelativeToolTip": "TechnicianService\\Controllers\\TechniciansController.cs",
               "ViewState": "AgIAAAgAAAAAAAAAAAAuwCYAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -471,11 +671,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 43,
               "Title": "TechnicianRepository.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\TechnicianService\\Repository\\TechnicianRepository.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\TechnicianService\\Repository\\TechnicianRepository.cs",
               "RelativeDocumentMoniker": "TechnicianService\\Repository\\TechnicianRepository.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\TechnicianService\\Repository\\TechnicianRepository.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\TechnicianService\\Repository\\TechnicianRepository.cs",
               "RelativeToolTip": "TechnicianService\\Repository\\TechnicianRepository.cs",
               "ViewState": "AgIAABcAAAAAAAAAAAAgwEQAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -483,24 +683,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleAssignmentService\\Program.cs",
-              "RelativeDocumentMoniker": "ScheduleAssignmentService\\Program.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleAssignmentService\\Program.cs*",
-              "RelativeToolTip": "ScheduleAssignmentService\\Program.cs*",
-              "ViewState": "AgIAAFsAAAAAAAAAAAAQwHoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-17T17:25:43.268Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 39,
               "Title": "ServiceHistoryServices.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ServiceHistoryService\\Service\\ServiceHistoryServices.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ServiceHistoryService\\Service\\ServiceHistoryServices.cs",
               "RelativeDocumentMoniker": "ServiceHistoryService\\Service\\ServiceHistoryServices.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ServiceHistoryService\\Service\\ServiceHistoryServices.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ServiceHistoryService\\Service\\ServiceHistoryServices.cs",
               "RelativeToolTip": "ServiceHistoryService\\Service\\ServiceHistoryServices.cs",
               "ViewState": "AgIAAHUAAAAAAAAAAAASwIgAAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -508,24 +695,23 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 38,
               "Title": "ServiceHistoryRepository.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ServiceHistoryService\\Repository\\ServiceHistoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ServiceHistoryService\\Repository\\ServiceHistoryRepository.cs",
               "RelativeDocumentMoniker": "ServiceHistoryService\\Repository\\ServiceHistoryRepository.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ServiceHistoryService\\Repository\\ServiceHistoryRepository.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ServiceHistoryService\\Repository\\ServiceHistoryRepository.cs",
               "RelativeToolTip": "ServiceHistoryService\\Repository\\ServiceHistoryRepository.cs",
               "ViewState": "AgIAABwAAAAAAAAAAAAkwC0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-18T06:54:10.409Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-18T06:54:10.409Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 28,
               "Title": "Schedule_Assignment.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleAssignmentService\\Models\\Schedule_Assignment.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleAssignmentService\\Models\\Schedule_Assignment.cs",
               "RelativeDocumentMoniker": "ScheduleAssignmentService\\Models\\Schedule_Assignment.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleAssignmentService\\Models\\Schedule_Assignment.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleAssignmentService\\Models\\Schedule_Assignment.cs",
               "RelativeToolTip": "ScheduleAssignmentService\\Models\\Schedule_Assignment.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -533,63 +719,23 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "ScheduleAssignmentService.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleAssignmentService\\Services\\ScheduleAssignmentService.cs",
-              "RelativeDocumentMoniker": "ScheduleAssignmentService\\Services\\ScheduleAssignmentService.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleAssignmentService\\Services\\ScheduleAssignmentService.cs",
-              "RelativeToolTip": "ScheduleAssignmentService\\Services\\ScheduleAssignmentService.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAQwD4AAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-17T17:15:16.387Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Schedule_Assignment_Repository.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleAssignmentService\\Repository\\Schedule_Assignment_Repository.cs",
-              "RelativeDocumentMoniker": "ScheduleAssignmentService\\Repository\\Schedule_Assignment_Repository.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleAssignmentService\\Repository\\Schedule_Assignment_Repository.cs",
-              "RelativeToolTip": "ScheduleAssignmentService\\Repository\\Schedule_Assignment_Repository.cs",
-              "ViewState": "AgIAACEAAAAAAAAAAAAnwMEAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-17T09:25:09.157Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 29,
               "Title": "DTOClass.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleAssignmentService\\DTO\\DTOClass.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleAssignmentService\\DTO\\DTOClass.cs",
               "RelativeDocumentMoniker": "ScheduleAssignmentService\\DTO\\DTOClass.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleAssignmentService\\DTO\\DTOClass.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleAssignmentService\\DTO\\DTOClass.cs",
               "RelativeToolTip": "ScheduleAssignmentService\\DTO\\DTOClass.cs",
               "ViewState": "AgIAABcAAAAAAAAAAAAUwBEAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-20T06:30:51.368Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-20T06:30:51.368Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "ServiceScheduleController.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleService\\Controllers\\ServiceScheduleController.cs",
-              "RelativeDocumentMoniker": "ScheduleService\\Controllers\\ServiceScheduleController.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleService\\Controllers\\ServiceScheduleController.cs",
-              "RelativeToolTip": "ScheduleService\\Controllers\\ServiceScheduleController.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAQwCMAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-16T06:57:18.255Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 44,
               "Title": "ServiceSchedule.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleService\\Models\\ServiceSchedule.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleService\\Models\\ServiceSchedule.cs",
               "RelativeDocumentMoniker": "ScheduleService\\Models\\ServiceSchedule.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleService\\Models\\ServiceSchedule.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleService\\Models\\ServiceSchedule.cs",
               "RelativeToolTip": "ScheduleService\\Models\\ServiceSchedule.cs",
               "ViewState": "AgIAAAgAAAAAAAAAAAAAwBUAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -597,11 +743,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 45,
               "Title": "ServiceScheduleService.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleService\\Services\\ServiceScheduleService.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleService\\Services\\ServiceScheduleService.cs",
               "RelativeDocumentMoniker": "ScheduleService\\Services\\ServiceScheduleService.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleService\\Services\\ServiceScheduleService.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleService\\Services\\ServiceScheduleService.cs",
               "RelativeToolTip": "ScheduleService\\Services\\ServiceScheduleService.cs",
               "ViewState": "AgIAABMBAAAAAAAAAAAwwAQBAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -609,11 +755,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 46,
               "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleService\\appsettings.json",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleService\\appsettings.json",
               "RelativeDocumentMoniker": "ScheduleService\\appsettings.json",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleService\\appsettings.json",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleService\\appsettings.json",
               "RelativeToolTip": "ScheduleService\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
@@ -621,11 +767,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 47,
               "Title": "ScheduleAssignmentService.http",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleAssignmentService\\ScheduleAssignmentService.http",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleAssignmentService\\ScheduleAssignmentService.http",
               "RelativeDocumentMoniker": "ScheduleAssignmentService\\ScheduleAssignmentService.http",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleAssignmentService\\ScheduleAssignmentService.http",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleAssignmentService\\ScheduleAssignmentService.http",
               "RelativeToolTip": "ScheduleAssignmentService\\ScheduleAssignmentService.http",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
@@ -633,36 +779,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "AuthController.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\UserService\\Controllers\\AuthController.cs",
-              "RelativeDocumentMoniker": "UserService\\Controllers\\AuthController.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\UserService\\Controllers\\AuthController.cs",
-              "RelativeToolTip": "UserService\\Controllers\\AuthController.cs",
-              "ViewState": "AgIAABwAAAAAAAAAAAAQwC4AAAA3AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T11:40:30.235Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleService\\Program.cs",
-              "RelativeDocumentMoniker": "ScheduleService\\Program.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleService\\Program.cs",
-              "RelativeToolTip": "ScheduleService\\Program.cs",
-              "ViewState": "AgIAAF4AAAAAAAAAAAAQwDAAAABEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-20T09:44:16.36Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 48,
               "Title": "ServiceHistory.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ServiceHistoryService\\Models\\ServiceHistory.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ServiceHistoryService\\Models\\ServiceHistory.cs",
               "RelativeDocumentMoniker": "ServiceHistoryService\\Models\\ServiceHistory.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ServiceHistoryService\\Models\\ServiceHistory.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ServiceHistoryService\\Models\\ServiceHistory.cs",
               "RelativeToolTip": "ServiceHistoryService\\Models\\ServiceHistory.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAAAAwA4AAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -670,11 +791,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 42,
               "Title": "AuthService.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\UserService\\Services\\AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\UserService\\Services\\AuthService.cs",
               "RelativeDocumentMoniker": "UserService\\Services\\AuthService.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\UserService\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\UserService\\Services\\AuthService.cs",
               "RelativeToolTip": "UserService\\Services\\AuthService.cs",
               "ViewState": "AgIAAC8AAAAAAAAAAADgv0EAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -682,11 +803,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 49,
               "Title": "ServiceHistoryDTO.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ServiceHistoryService\\DTOs\\ServiceHistoryDTO.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ServiceHistoryService\\DTOs\\ServiceHistoryDTO.cs",
               "RelativeDocumentMoniker": "ServiceHistoryService\\DTOs\\ServiceHistoryDTO.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ServiceHistoryService\\DTOs\\ServiceHistoryDTO.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ServiceHistoryService\\DTOs\\ServiceHistoryDTO.cs",
               "RelativeToolTip": "ServiceHistoryService\\DTOs\\ServiceHistoryDTO.cs",
               "ViewState": "AgIAAAsAAAAAAAAAAAAgwBYAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -694,11 +815,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 50,
               "Title": "ScheduleMonitoringWorker.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleService\\BackgroundService\\ScheduleMonitoringWorker.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleService\\BackgroundService\\ScheduleMonitoringWorker.cs",
               "RelativeDocumentMoniker": "ScheduleService\\BackgroundService\\ScheduleMonitoringWorker.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleService\\BackgroundService\\ScheduleMonitoringWorker.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleService\\BackgroundService\\ScheduleMonitoringWorker.cs",
               "RelativeToolTip": "ScheduleService\\BackgroundService\\ScheduleMonitoringWorker.cs",
               "ViewState": "AgIAADEAAAAAAAAAAAAWwEIAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -706,48 +827,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\OdometerService\\Program.cs",
-              "RelativeDocumentMoniker": "OdometerService\\Program.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\OdometerService\\Program.cs",
-              "RelativeToolTip": "OdometerService\\Program.cs",
-              "ViewState": "AgIAAFcAAAAAAAAAAAAAAFcAAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-16T05:03:36.085Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 42,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ServiceHistoryService\\Program.cs",
-              "RelativeDocumentMoniker": "ServiceHistoryService\\Program.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ServiceHistoryService\\Program.cs",
-              "RelativeToolTip": "ServiceHistoryService\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-16T14:39:57.801Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 43,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\TechnicianService\\Program.cs",
-              "RelativeDocumentMoniker": "TechnicianService\\Program.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\TechnicianService\\Program.cs",
-              "RelativeToolTip": "TechnicianService\\Program.cs",
-              "ViewState": "AgIAADoAAAAAAAAAAAAQwEMAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-17T16:30:18.655Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 51,
               "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleService\\Properties\\launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleService\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "ScheduleService\\Properties\\launchSettings.json",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleService\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleService\\Properties\\launchSettings.json",
               "RelativeToolTip": "ScheduleService\\Properties\\launchSettings.json",
               "ViewState": "AgIAAAwAAAAAAAAAAAAAABoAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
@@ -755,11 +839,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 52,
               "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\TechnicianService\\appsettings.json",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\TechnicianService\\appsettings.json",
               "RelativeDocumentMoniker": "TechnicianService\\appsettings.json",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\TechnicianService\\appsettings.json",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\TechnicianService\\appsettings.json",
               "RelativeToolTip": "TechnicianService\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
@@ -767,24 +851,23 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 37,
               "Title": "Master.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\MasterService\\Models\\Master.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\MasterService\\Models\\Master.cs",
               "RelativeDocumentMoniker": "MasterService\\Models\\Master.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\MasterService\\Models\\Master.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\MasterService\\Models\\Master.cs",
               "RelativeToolTip": "MasterService\\Models\\Master.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAuwBUAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-20T12:28:43.658Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-20T12:28:43.658Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 53,
               "Title": "MasterRepository.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\MasterService\\Repository\\MasterRepository.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\MasterService\\Repository\\MasterRepository.cs",
               "RelativeDocumentMoniker": "MasterService\\Repository\\MasterRepository.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\MasterService\\Repository\\MasterRepository.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\MasterService\\Repository\\MasterRepository.cs",
               "RelativeToolTip": "MasterService\\Repository\\MasterRepository.cs",
               "ViewState": "AgIAAB0AAAAAAAAAAAASwC4AAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -792,24 +875,23 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 36,
               "Title": "MasterController.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\MasterService\\Controllers\\MasterController.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\MasterService\\Controllers\\MasterController.cs",
               "RelativeDocumentMoniker": "MasterService\\Controllers\\MasterController.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\MasterService\\Controllers\\MasterController.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\MasterService\\Controllers\\MasterController.cs",
               "RelativeToolTip": "MasterService\\Controllers\\MasterController.cs",
               "ViewState": "AgIAAEgAAAAAAAAAAAAhwCoAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-20T08:13:12.464Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-20T08:13:12.464Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 55,
               "Title": "MasterDataResponse.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleService\\DTOs\\MasterDataResponse.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleService\\DTOs\\MasterDataResponse.cs",
               "RelativeDocumentMoniker": "ScheduleService\\DTOs\\MasterDataResponse.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleService\\DTOs\\MasterDataResponse.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleService\\DTOs\\MasterDataResponse.cs",
               "RelativeToolTip": "ScheduleService\\DTOs\\MasterDataResponse.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -817,11 +899,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 54,
               "Title": "ApiResponse.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleService\\DTOs\\ApiResponse.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleService\\DTOs\\ApiResponse.cs",
               "RelativeDocumentMoniker": "ScheduleService\\DTOs\\ApiResponse.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleService\\DTOs\\ApiResponse.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleService\\DTOs\\ApiResponse.cs",
               "RelativeToolTip": "ScheduleService\\DTOs\\ApiResponse.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -829,11 +911,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 56,
               "Title": "ServiceScheduleContext.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleService\\Models\\ServiceScheduleContext.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleService\\Models\\ServiceScheduleContext.cs",
               "RelativeDocumentMoniker": "ScheduleService\\Models\\ServiceScheduleContext.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleService\\Models\\ServiceScheduleContext.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleService\\Models\\ServiceScheduleContext.cs",
               "RelativeToolTip": "ScheduleService\\Models\\ServiceScheduleContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -841,11 +923,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 57,
               "Title": "MasterDTO.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleService\\DTOs\\MasterDTO.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleService\\DTOs\\MasterDTO.cs",
               "RelativeDocumentMoniker": "ScheduleService\\DTOs\\MasterDTO.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleService\\DTOs\\MasterDTO.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleService\\DTOs\\MasterDTO.cs",
               "RelativeToolTip": "ScheduleService\\DTOs\\MasterDTO.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -853,98 +935,47 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "VehiclesController.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\VehicleService\\Controllers\\VehiclesController.cs",
-              "RelativeDocumentMoniker": "VehicleService\\Controllers\\VehiclesController.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\VehicleService\\Controllers\\VehiclesController.cs",
-              "RelativeToolTip": "VehicleService\\Controllers\\VehiclesController.cs",
-              "ViewState": "AgIAAIQAAAAAAAAAAADgv40AAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-12T10:17:41.59Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 53,
-              "Title": "VehicleRepository.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\VehicleService\\Repository\\VehicleRepository.cs",
-              "RelativeDocumentMoniker": "VehicleService\\Repository\\VehicleRepository.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\VehicleService\\Repository\\VehicleRepository.cs",
-              "RelativeToolTip": "VehicleService\\Repository\\VehicleRepository.cs",
-              "ViewState": "AgIAAD0AAAAAAAAAAAAawEcAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T09:41:04.167Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 52,
-              "Title": "VehiclesService.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\VehicleService\\Services\\VehiclesService.cs",
-              "RelativeDocumentMoniker": "VehicleService\\Services\\VehiclesService.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\VehicleService\\Services\\VehiclesService.cs",
-              "RelativeToolTip": "VehicleService\\Services\\VehiclesService.cs",
-              "ViewState": "AgIAAJsAAAAAAAAAAAAawKUAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-16T03:30:01.201Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 54,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\VehicleService\\Program.cs",
-              "RelativeDocumentMoniker": "VehicleService\\Program.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\VehicleService\\Program.cs",
-              "RelativeToolTip": "VehicleService\\Program.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAQwBoAAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-16T04:56:13.003Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 31,
               "Title": "OdometerRepository.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\OdometerService\\Repository\\OdometerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\OdometerService\\Repository\\OdometerRepository.cs",
               "RelativeDocumentMoniker": "OdometerService\\Repository\\OdometerRepository.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\OdometerService\\Repository\\OdometerRepository.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\OdometerService\\Repository\\OdometerRepository.cs",
               "RelativeToolTip": "OdometerService\\Repository\\OdometerRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T09:30:42.888Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-15T09:30:42.888Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 30,
               "Title": "OdometerServices.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\OdometerService\\Services\\OdometerServices.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\OdometerService\\Services\\OdometerServices.cs",
               "RelativeDocumentMoniker": "OdometerService\\Services\\OdometerServices.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\OdometerService\\Services\\OdometerServices.cs*",
-              "RelativeToolTip": "OdometerService\\Services\\OdometerServices.cs*",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\OdometerService\\Services\\OdometerServices.cs",
+              "RelativeToolTip": "OdometerService\\Services\\OdometerServices.cs",
               "ViewState": "AgIAAFIAAAAAAAAAAAAAwDoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T09:30:13.181Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-15T09:30:13.181Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 32,
               "Title": "OdometerController.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\OdometerService\\Controller\\OdometerController.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\OdometerService\\Controller\\OdometerController.cs",
               "RelativeDocumentMoniker": "OdometerService\\Controller\\OdometerController.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\OdometerService\\Controller\\OdometerController.cs*",
-              "RelativeToolTip": "OdometerService\\Controller\\OdometerController.cs*",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\OdometerService\\Controller\\OdometerController.cs",
+              "RelativeToolTip": "OdometerService\\Controller\\OdometerController.cs",
               "ViewState": "AgIAADQAAAAAAAAAAAAkwDwAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T09:29:52.592Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-15T09:29:52.592Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 55,
+              "DocumentIndex": 58,
               "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\VehicleService\\Properties\\launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\VehicleService\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "VehicleService\\Properties\\launchSettings.json",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\VehicleService\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\VehicleService\\Properties\\launchSettings.json",
               "RelativeToolTip": "VehicleService\\Properties\\launchSettings.json",
               "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
@@ -952,11 +983,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 56,
+              "DocumentIndex": 59,
               "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\VehicleService\\appsettings.json",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\VehicleService\\appsettings.json",
               "RelativeDocumentMoniker": "VehicleService\\appsettings.json",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\VehicleService\\appsettings.json",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\VehicleService\\appsettings.json",
               "RelativeToolTip": "VehicleService\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
@@ -964,11 +995,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 57,
+              "DocumentIndex": 60,
               "Title": "MasterDTO.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\VehicleService\\DTOs\\MasterDTO.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\VehicleService\\DTOs\\MasterDTO.cs",
               "RelativeDocumentMoniker": "VehicleService\\DTOs\\MasterDTO.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\VehicleService\\DTOs\\MasterDTO.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\VehicleService\\DTOs\\MasterDTO.cs",
               "RelativeToolTip": "VehicleService\\DTOs\\MasterDTO.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -976,23 +1007,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 58,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\UserService\\Program.cs",
-              "RelativeDocumentMoniker": "UserService\\Program.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\UserService\\Program.cs",
-              "RelativeToolTip": "UserService\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHcAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T09:41:42.037Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 59,
+              "DocumentIndex": 61,
               "Title": "Technician.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\TechnicianService\\models\\Technician.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\TechnicianService\\models\\Technician.cs",
               "RelativeDocumentMoniker": "TechnicianService\\models\\Technician.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\TechnicianService\\models\\Technician.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\TechnicianService\\models\\Technician.cs",
               "RelativeToolTip": "TechnicianService\\models\\Technician.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAuwAkAAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -1000,11 +1019,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 61,
+              "DocumentIndex": 62,
               "Title": "UserRepository.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\UserService\\Repository\\UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\UserService\\Repository\\UserRepository.cs",
               "RelativeDocumentMoniker": "UserService\\Repository\\UserRepository.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\UserService\\Repository\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\UserService\\Repository\\UserRepository.cs",
               "RelativeToolTip": "UserService\\Repository\\UserRepository.cs",
               "ViewState": "AgIAABgAAAAAAAAAAAAowCUAAAAnAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -1012,35 +1031,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 60,
-              "Title": "User.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\UserService\\Models\\User.cs",
-              "RelativeDocumentMoniker": "UserService\\Models\\User.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\UserService\\Models\\User.cs",
-              "RelativeToolTip": "UserService\\Models\\User.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAA0wAkAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T09:25:09.05Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "UserDTO.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\UserService\\DTO\\UserDTO.cs",
-              "RelativeDocumentMoniker": "UserService\\DTO\\UserDTO.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\UserService\\DTO\\UserDTO.cs",
-              "RelativeToolTip": "UserService\\DTO\\UserDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-15T09:36:06.03Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 62,
+              "DocumentIndex": 63,
               "Title": "IUserRepository.cs",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\UserService\\Repository\\IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\UserService\\Repository\\IUserRepository.cs",
               "RelativeDocumentMoniker": "UserService\\Repository\\IUserRepository.cs",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\UserService\\Repository\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\UserService\\Repository\\IUserRepository.cs",
               "RelativeToolTip": "UserService\\Repository\\IUserRepository.cs",
               "ViewState": "AgIAAA4AAAAAAAAAAAAswAoAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -1048,27 +1043,26 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 63,
+              "DocumentIndex": 64,
               "Title": "ScheduleService",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleService\\ScheduleService.csproj",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleService\\ScheduleService.csproj",
               "RelativeDocumentMoniker": "ScheduleService\\ScheduleService.csproj",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\ScheduleService\\ScheduleService.csproj",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\ScheduleService\\ScheduleService.csproj",
               "RelativeToolTip": "ScheduleService\\ScheduleService.csproj",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-06-18T17:34:04.991Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 33,
               "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\OdometerService\\appsettings.json",
+              "DocumentMoniker": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\OdometerService\\appsettings.json",
               "RelativeDocumentMoniker": "OdometerService\\appsettings.json",
-              "ToolTip": "C:\\Users\\2492254\\Downloads\\MasterSolution (7)\\fleetBackEnd\\OdometerService\\appsettings.json",
+              "ToolTip": "C:\\Users\\2492233\\OneDrive - Cognizant\\Desktop\\Project\\Backend\\BackEndFinalAfterAllChanges\\OdometerService\\appsettings.json",
               "RelativeToolTip": "OdometerService\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-06-16T05:29:30.231Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-16T05:29:30.231Z"
             }
           ]
         }

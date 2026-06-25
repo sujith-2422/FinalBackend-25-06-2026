@@ -17,12 +17,21 @@ namespace ScheduleService
             // Add services to the container.
 
 
-            builder.Services.AddCors(options =>
+            //builder.Services.AddCors(options =>
+            //{
+            //    options.AddPolicy("AllowAngular",
+            //        policy => policy.WithOrigins("http://localhost:4200") // Your Angular URL
+            //                        .AllowAnyMethod()                     // Allows GET, PUT, POST, DELETE
+            //                        .AllowAnyHeader());                   // Allows Authorization headers
+            //});
+            builder.Services.AddCors(Options =>
             {
-                options.AddPolicy("AllowAngular",
-                    policy => policy.WithOrigins("http://localhost:4200") // Your Angular URL
-                                    .AllowAnyMethod()                     // Allows GET, PUT, POST, DELETE
-                                    .AllowAnyHeader());                   // Allows Authorization headers
+                Options.AddPolicy("policy", policy =>
+                {
+                    policy.AllowAnyHeader();
+                    policy.AllowAnyMethod();
+                    policy.AllowAnyOrigin();
+                });
             });
             builder.Services.AddControllers();
 
@@ -96,7 +105,7 @@ namespace ScheduleService
 
             var app = builder.Build();
 
-            app.UseCors("AllowAngular");
+            app.UseCors("policy");
 
             // Configure the HTTP request pipeline.
             if (app.Environment.IsDevelopment())

@@ -18,16 +18,25 @@ namespace ServiceHistoryService
                 options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 
 
-            builder.Services.AddCors(options =>
+            //builder.Services.AddCors(options =>
+            //{
+            //    options.AddPolicy("AllowAll",
+            //        policy => policy.WithOrigins("http://localhost:4200") // Your Angular URL
+            //                        .AllowAnyMethod()
+            //                        .AllowAnyHeader());
+            //});
+            builder.Services.AddCors(Options =>
             {
-                options.AddPolicy("AllowAll",
-                    policy => policy.WithOrigins("http://localhost:4200") // Your Angular URL
-                                    .AllowAnyMethod()
-                                    .AllowAnyHeader());
+                Options.AddPolicy("policy", policy =>
+                {
+                    policy.AllowAnyHeader();
+                    policy.AllowAnyMethod();
+                    policy.AllowAnyOrigin();
+                });
             });
 
 
-                builder.Services.AddControllers();
+            builder.Services.AddControllers();
 
                 builder.Services.AddScoped<ServiceHistoryService.Service.ServiceHistoryServices>();
                 builder.Services.AddScoped<ServiceHistoryService.Repository.ServiceHistoryRepository>();
@@ -76,7 +85,7 @@ namespace ServiceHistoryService
                 builder.Services.AddSwaggerGen();
 
                 var app = builder.Build();
-                app.UseCors("AllowAll");
+                app.UseCors("policy");
 
                 // Configure the HTTP request pipeline.
                 if (app.Environment.IsDevelopment())

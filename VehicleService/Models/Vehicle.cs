@@ -8,7 +8,7 @@ namespace VehicleService.Models
     {
         [Key]
         [DatabaseGenerated(DatabaseGeneratedOption.None)]
-        [RegularExpression(@"^[VH]{2}-\d{4}$", ErrorMessage = "Registration ID must be in the format VH-1234 (VH- followed by 4 digits).")]
+        //[RegularExpression(@"^[VH]{2}-\d{4}$", ErrorMessage = "Registration ID must be in the format VH-1234 (VH- followed by 4 digits).")]
 
         public string RegId { get; set; }
 

@@ -5,14 +5,14 @@ using Microsoft.EntityFrameworkCore.Infrastructure;
 using Microsoft.EntityFrameworkCore.Metadata;
 using Microsoft.EntityFrameworkCore.Migrations;
 using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
-using ScheduleService.Models;
+using ServiceHistoryService.Models;
 
 #nullable disable
 
-namespace ScheduleService.Migrations
+namespace ServiceHistoryService.Migrations
 {
-    [DbContext(typeof(ScheduleContext))]
-    [Migration("20260623062427_first")]
+    [DbContext(typeof(ServiceHistoryContext))]
+    [Migration("20260624170739_first")]
     partial class first
     {
         /// <inheritdoc />
@@ -20,52 +20,47 @@ namespace ScheduleService.Migrations
         {
 #pragma warning disable 612, 618
             modelBuilder
-                .HasAnnotation("ProductVersion", "8.0.2")
+                .HasAnnotation("ProductVersion", "8.0.26")
                 .HasAnnotation("Relational:MaxIdentifierLength", 128);
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
-            modelBuilder.Entity("ScheduleService.Models.ServiceSchedule", b =>
+            modelBuilder.Entity("ServiceHistoryService.Models.ServiceHistory", b =>
                 {
-                    b.Property<string>("ServiceId")
+                    b.Property<string>("HistoryId")
                         .HasColumnType("nvarchar(450)");
 
-                    b.Property<string>("Description")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<int>("Kilometer")
-                        .HasColumnType("int");
-
-                    b.Property<DateTime>("LastServiceDate")
+                    b.Property<DateTime>("CompletedDate")
                         .HasColumnType("datetime2");
-
-                    b.Property<string>("Model")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
-
-                    b.Property<string>("NameOfService")
-                        .IsRequired()
-                        .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("RegId")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<DateTime>("ScheduleDate")
-                        .HasColumnType("datetime2");
-
-                    b.Property<string>("Status")
+                    b.Property<string>("ServiceId")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.Property<string>("Type")
+                    b.Property<string>("ServiceType")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.HasKey("ServiceId");
+                    b.Property<string>("TechnicianId")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
 
-                    b.ToTable("ServiceSchedules");
+                    b.Property<double>("TotalCost")
+                        .HasColumnType("float");
+
+                    b.Property<double>("TotalLabourCost")
+                        .HasColumnType("float");
+
+                    b.Property<double>("TotalPartsCost")
+                        .HasColumnType("float");
+
+                    b.HasKey("HistoryId");
+
+                    b.ToTable("ServiceHistories");
                 });
 #pragma warning restore 612, 618
         }

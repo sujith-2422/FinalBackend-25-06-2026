@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("OdometerService")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f92ca5d2fc1a5d39fbbbb7868b636653ed18abc6")]
 [assembly: System.Reflection.AssemblyProductAttribute("OdometerService")]
 [assembly: System.Reflection.AssemblyTitleAttribute("OdometerService")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
